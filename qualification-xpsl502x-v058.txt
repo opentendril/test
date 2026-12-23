@@ -1,0 +1,1 @@
+OpenTendril installed-runtime qualification marker: xpsl502x v0.5.8 2026-12-23.
